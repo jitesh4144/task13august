@@ -1,9 +1,13 @@
 
+
 we are inside the first branch and modifing hello.txt first time
+
+we are inside the third branch and modifing hello.txt first time
+
 
 
 we are inside the second branch and modifing hello.txt first time
 
 
-we are in the master branch and merging first into master and solving merge conflict
+we are in the master branch and merging third into master and solving merge conflict
 
