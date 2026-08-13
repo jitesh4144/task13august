@@ -1,5 +1,6 @@
 
 
+
 we are inside the first branch and modifing hi.txt first time
 
 we are inside the second branch and modifing hi.txt first time
@@ -10,3 +11,7 @@ we are in the master branch and merging first into master and solving merge conf
 
 we are in the master branch and merging third into master and solving merge conflict
 
+
+we are inside the fourth branch and modifing hi.txt first time
+
+solving merge conflict last time by merging foutth in master
